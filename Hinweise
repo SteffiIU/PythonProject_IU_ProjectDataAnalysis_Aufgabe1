@@ -1,0 +1,20 @@
+Nach der ersten Erfolgreichen Tests wurde eine Funktion hinzugefügt welche die Ergebnisse mit den Themen
+nach Bezirken aufteilt, um die Aussagekraft zu verbessern.
+
+Das Grundprogramm läuft als main, die Verbesserung als Verbesserung_Bezirke.
+
+Problemstellung 1: Richtige BiBs zu finden und die Dokumentation dazu.
+Funktionen die schon Programmiert sind, müssen nicht neu erfunden werden. 
+
+sklearn enthält bereits alles um Wort Vektoren zu erstellen
+nltk kann Texte bereinigen und zerlegen, um es dann zu analysieren. Kann schon Lemmatisierung und Stemming
+gensim zu Textanalyse genauer erkennt Bedeutungszusammenhänge, Themen und Ähnlichkeiten in Texten, enthält Wörterbuch
+spacy kompaktes vortrainiertes sprachmodell, nicht benötigte Komponenten werden zur verbesserten Laufzeit ausgesparrt (disable)
+
+Deutsche Stoppwörter wurden um störende und für themenbedeutung überflüssige Wörter erweitert, welche nicht beachtet werden
+
+Coherenz der Theme wird berücksichtigt, was in gesammtschau zu einer Reduzierung der Themen führt.
+
+Windwos speziell musste alles in eine main Methode verpackt werden, da sonst immer ein RunTimeError aufgetreten war. Abhilfe 
+durch workers half nur bei einem Teilprogramm.
+
