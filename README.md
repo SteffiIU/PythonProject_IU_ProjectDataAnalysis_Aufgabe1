@@ -5,3 +5,5 @@ je nachdem, wann der Code getestet wird.
 
 Code wurde grafische Darstellung nach Bezirken hinzugefügt. 
 Grundversion unter main, verbesserung unter Verbesserun_Bezirke
+
+Weitere Erklärungn in Hinweise
