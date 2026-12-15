@@ -4,6 +4,6 @@ Der Datensatz wird kontinuierlich fortgeschrieben, was zu veränderten Ergebniss
 je nachdem, wann der Code getestet wird.
 
 Code wurde grafische Darstellung nach Bezirken hinzugefügt. 
-Grundversion unter main, verbesserung unter Verbesserun_Bezirke und 
+Grundversion unter main, verbesserung unter Verbesserun_Bezirke und Verbesserungen in main
 
 Weitere Erklärungn in Hinweise
