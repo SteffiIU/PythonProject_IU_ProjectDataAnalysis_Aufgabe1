@@ -97,7 +97,7 @@ stoppwoerter = set(stopwords.words("german"))
 stoppwoerter.update({
     "meld", "meldung", "meldungen", "hallo", "sehr", "geehrte", "geehrter",
     "bitte", "danke", "seit", "sowie", "herr", "frau", "damen", "herren",
-    "strasse", "straße", "berlin", "bezirk", "ordnung", "ordnungsamt",
+    "strasse", "straße", "berlin", "bezirk", "ordnung", "ordnungsamt", "NaN"
 })
 
 # ============================================================
