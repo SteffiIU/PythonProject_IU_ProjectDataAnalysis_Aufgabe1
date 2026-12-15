@@ -18,3 +18,8 @@ Coherenz der Theme wird berücksichtigt, was in gesammtschau zu einer Reduzierun
 Windwos speziell musste alles in eine main Methode verpackt werden, da sonst immer ein RunTimeError aufgetreten war. Abhilfe 
 durch workers half nur bei einem Teilprogramm.
 
+Weil die Ergebnisse nicht so ganz zufriedenstellend waren, wurde zunächst eine Auswertung für die Verteilung der Themen auf die Stadtbezirke
+eingefügt. Dazu eine grafische Darstellung welche Themen in welchem Bezirk besonders wichtig sind.
+Weiterhin wurden die Modelle angepasst. In verbesserungen in Main wurde zusätzlich das Modell eLDA und NMF verwendet, um die Ergebnisse zu verbessern.
+
+Um das Programm besser nachvollziehen zu können wurde eine Schleife eingebaut, dass alle verwendeten variabelen mit der letzten Belegung ausgegeben wird
